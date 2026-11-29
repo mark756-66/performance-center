@@ -2,7 +2,13 @@
 
 一个轻量的 Windows 性能监控 + 电源模式切换面板。深色霓虹界面，实时显示 CPU 封装温度、每核温度、频率与功耗，并支持四种电源模式一键切换。
 
-![screenshot](assets/screenshot.png)
+<p align="center">
+  <img src="assets/screenshot.png" width="440" alt="Performance Center 界面截图">
+</p>
+
+<p align="center">
+  <i>深色界面 · 渐变温度环 · 四核独立监控 · 一键切换电源模式</i>
+</p>
 
 > 为 ThinkPad X13 Gen 1（i5-10210U）开发，理论上兼容所有 Windows 10/11 机器。
 
@@ -18,6 +24,14 @@
 | **电源模式切换** | 性能 / 平衡 / 清凉 / 省电，一键调用 `powercfg` 切换电源方案与最大处理器状态 |
 | **平滑动画** | 数值指数插值，60 ms 一帧，避免跳变 |
 | **零第三方依赖** | 纯 Python 标准库 + tkinter，exe 仅 ~9 MB |
+
+<p align="center">
+  <img src="assets/detail.png" width="440" alt="温度环与四核监控特写">
+</p>
+
+<p align="center">
+  <i>温度环按 TjMax 比例着色；四核各自显示当前温度与负载</i>
+</p>
 
 ---
 
